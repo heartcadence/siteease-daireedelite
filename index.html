@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dairee Delite - Retro Ice Cream Shop</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&amp;family=Oswald:wght@400;700&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'retro-cream': '#f9f4e2',
+            'retro-red': '#C92A2A',
+            'retro-red-dark': '#A02020',
+            'retro-teal': '#5ea4a6',
+            'retro-teal-dark': '#3C7A7A',
+            'retro-brown': '#5C4033',
+          },
+          fontFamily: {
+            'lobster': ['Lobster', 'cursive'],
+            'oswald': ['Oswald', 'sans-serif'],
+            'sans': ['Open Sans', 'sans-serif'],
+          },
+          boxShadow: {
+            'retro': '4px 4px 0px 0px rgba(0,0,0,0.2)',
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-styles">
+    body {
+      background-color: #E0F2F1; /* Light mint background outside the main container */
+    }
+    .wavy-border-bottom {
+      background-image: radial-gradient(circle at 10px 0, transparent 10px, #C92A2A 11px);
+      background-size: 20px 20px;
+      background-repeat: repeat-x;
+      height: 20px;
+      width: 100%;
+      top: -20px;
+      position: absolute;
+    }
+  </style>
+</head>
+<body class="font-sans text-gray-800 p-4 md:p-8 min-h-screen flex justify-center items-start">
+<!-- BEGIN: MainContainer -->
+<div class="bg-retro-cream w-full max-w-5xl rounded-3xl shadow-2xl overflow-hidden relative border-8 border-retro-cream">
+<!-- BEGIN: Header -->
+<header class="flex flex-col md:flex-row justify-between items-center p-6 md:p-8">
+<div class="mb-4 md:mb-0">
+<img alt="Dair-ee Delite Vintage Logo" class="h-16 md:h-20 drop-shadow-md" src="logo.png" style=""/>
+</div>
+<nav>
+<ul class="flex flex-wrap justify-center space-x-6 font-oswald font-bold tracking-wider text-sm md:text-base">
+<li class="" style=""><a class="hover:text-retro-red transition-colors uppercase" href="#" style="">Menu</a></li>
+<li class="" style=""><a class="hover:text-retro-red transition-colors uppercase" href="#" style="">History</a></li>
+<li class="" style=""><a class="hover:text-retro-red transition-colors uppercase" href="#" style="">Gallery</a></li>
+<li class="" style=""><a class="hover:text-retro-red transition-colors uppercase" href="#" style="">Location</a></li>
+</ul>
+</nav>
+<div class="mt-4 md:mt-0">
+<button class="bg-retro-red hover:bg-retro-red-dark text-white font-oswald font-bold py-1.5 px-4 text-sm rounded-full shadow-retro transition-transform transform hover:-translate-y-1 uppercase tracking-wider" style="">
+          Order Online
+        </button>
+</div>
+</header>
+<!-- END: Header -->
+<main>
+<!-- BEGIN: Hero Section -->
+<section class="text-center px-4 py-8">
+<h1 class="font-lobster text-5xl md:text-7xl text-retro-red mb-10 drop-shadow-sm" style="">Serving Brantford since 1953</h1>
+<div class="relative max-w-3xl mx-auto">
+<!-- Main Hero Image -->
+<div class="rounded-[3rem] overflow-hidden border-8 border-white shadow-xl relative z-10">
+<img alt="Giant Ice Cream Sundae" class="w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3CLIa9rh91E_G3DIhkioopuDEYaHTrcSQgqR_OnXfmkQn2ef_4IXRBmqLw5j3kRqsu7RcE4g4NMKCh_0QSV_soGALmCfF-4RoU2aatXZ9q-4WdmFwLjmv9GkJ-ZGKVUX2lirPyM4Ekkgs0A3lHFQvbhhUFvPdTNbTTNBG-DlEZzkxeV9D-wUpmx9q6T44i95opzh0tvwYEYrdkC6x0V0a-EXEENNnkFeLxMlDwwRsQPW7WogJ00QCsKfwwTSRIDppjnZO338FsyqK" style=""/>
+</div>
+<!-- 70 Years Badge -->
+<div class="absolute -top-6 -right-6 z-20 w-32 h-32 md:w-40 md:h-40 rounded-full border-[8px] border-dotted border-white bg-[#6b3f3a] text-white shadow-xl flex items-center justify-center transform rotate-12">
+<div class="text-center font-oswald font-bold rounded-full p-4 h-full w-full flex flex-col justify-center items-center">
+<span class="text-sm uppercase tracking-widest" style="">Est. 1953</span>
+<span class="text-4xl md:text-5xl leading-none my-1" style="">70</span>
+<span class="text-lg uppercase tracking-widest" style="">Years</span>
+</div>
+</div>
+<!-- Cute Ice Cream Character -->
+<div class="absolute -bottom-10 -right-16 z-20 hidden md:block">
+<img alt="Cute Ice Cream Character" class="h-48 drop-shadow-xl transform -rotate-6" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEcNjAY1j0RtRP68h-H1l9JMTu8E01yWhfWimN93EdDTXT7vFgt2nDhkZ7f1fLh5ndzyIT8oAwsN--Jc5F-16S0D8B-fvBxNYJYKlJ-wm2_GVukqXDf3jABGYO_pRBPOdPfHp5cN8bf9CMTXa5FHB2P2bkfg0fGMMzow6fujvV9NPyDSjBuCmHSOMEyAY3teJMKI6X_JU-gq90Is-GJigEvSkQUgwPMSFCtRKbj-EhybmxUQ4avNqgGTSbLcxbfiRnFx5heN71Tjxv" style=""/>
+</div>
+</div>
+<div class="mt-12">
+<button class="bg-retro-red hover:bg-retro-red-dark text-white font-oswald font-bold text-xl py-4 px-10 rounded-full shadow-retro transition-transform transform hover:-translate-y-1 uppercase tracking-wider border-2 border-retro-red-dark" style="">
+            Visit This 70-Year Staple
+          </button>
+</div>
+</section>
+<!-- END: Hero Section -->
+<div class="flex flex-col md:flex-row gap-8 p-4 md:p-8">
+<!-- BEGIN: Left Column (Legend) -->
+<div class="w-full md:w-1/2">
+<section class="bg-[#EFE6CF] p-8 rounded-3xl border-4 border-white shadow-md h-full relative">
+<h2 class="font-oswald text-4xl font-bold text-retro-brown mb-6 text-center uppercase tracking-wide" style="">The Legend</h2>
+<div class="text-sm md:text-base leading-relaxed text-retro-brown space-y-4 pr-0 md:pr-32">
+<p class="" style="">Dairee Delite is a Brantford. Mitos ice cream shop was created asms aomninismon and. onet eiteute apin oer M55 os vsieoat then:.Aic was noxr aboolate filvonipde showmedis until tradeom-stored conlineous.</p>
+<p class="" style="">Our 1950s cure wed closed the crwo sooketiredweer t loonz of custeme. Fairdi rest.dor, /t was on Kettert. Tod both made tasi the Dnxtramloy yeserkoriev tierpr aolnzed to tics tatet was sioen a speeselxed in lestogies of proneutive Ae to our creamrteutimoes and laodss, vchmais hrcceset, w bosent end Aod hersecred bl whars sesite fiests, xod lead backyroar m a spcelous resolts of meeiner Chowyy Rasiers. Someone a siebet is diaoscied of before and fastroa the food and clisicwrous attaches.</p>
+<p class="" style="">We en wchst to aogcre a dig tnvnricul makeream beetress and osaild ean the ecny vroit in onlieout of musher faers brits wherob msahos. The irreo louere ngien aocivsronier have the thran even.</p>
+</div>
+<!-- Polaroids -->
+<div class="mt-8 md:absolute md:top-20 md:-right-10 flex flex-col gap-4 items-center">
+<div class="bg-white p-2 rounded shadow-md transform rotate-3">
+<img alt="Vintage photo of people" class="w-48 h-auto" parentelementclass="bg-white p-3 pb-8 rounded shadow-xl transform rotate-3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB72C2G3PKQ_Q6QshVjZMewhaO0SL9KeUuBEPCf46PkfmwsKndyKEXCmEf6CqwlRH7GqAYVR_TVYZdN9FKtSwpfcchJNy3wE6s42aK2xX8TJUPnwc_DXcN8CEz6m_TI0H6nWm1OQHYFw8RBC-UPPXjPIxiMWVBhyMj57mhwf1MbwhvMw374CCzEwjAjP6KTZqPi4LUtqogBqXN-A6WZok05hbYleYBDIKIuBsRMa9RvoAQxChrh-iCVdo2HUUMymBifshbUDQbgZ_kB" style=""/>
+</div>
+<div class="bg-white p-2 rounded shadow-md transform -rotate-2">
+<img alt="Vintage photo of shop" class="w-48 h-auto" parentelementclass="bg-white p-3 pb-8 rounded shadow-xl transform -rotate-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcu6SOZR9AAXMKdPDzzDbjvroXMzDeEkRcOH3CtMebK3bNxeocWFJXEUfTQUXg2NW6KayrfV9vbvFUvh_maNQV6mizVc8a4REDVuS-JiIePn8Ug7tHyFPn6JkjVls5EB5eRL7TPodJ3Pc_lV5d1x4ZRpbVflu1819CLlzE40mJOhH4qPt45haDQI38mIjyLSlDWZpYu5eDsQAjeWnnOellcSdwKSD0snCKI1snP7YAEhp_SZWFigq5mxIV7GQHlQaZ7pgS6_pBytqP" style=""/>
+</div>
+</div>
+</section>
+</div>
+<!-- END: Left Column -->
+<!-- BEGIN: Right Column (Menu & Favorites) -->
+<div class="w-full md:w-1/2 flex flex-col gap-12">
+<!-- BEGIN: Menu Section -->
+<section>
+<h2 class="font-oswald text-3xl font-bold text-retro-brown mb-6 text-center uppercase tracking-wide" style="">Menu</h2>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Menu Item 1 -->
+<div class="bg-retro-teal rounded-[20px] p-2 border-2 border-white outline outline-4 outline-retro-teal shadow-lg drop-shadow-md text-center flex flex-col items-center justify-between m-1">
+<div class="bg-white rounded-xl overflow-hidden mb-2 w-full aspect-[4/5]">
+<img alt="Sundaes" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRe41NT0ggqSOf-Cozv1vQ50aOoahL1VgE9yOKovqJ5vJovR45aiwmo9rkJqO903rl0x-LcyeQ-Pq6MrAqAPirVbkMWqEcsB-9iyA6HnH0CVVnTe-fN4bImg-QybejZsUrLzyhZMFCL6bBSWyOH5nc1QTwudsZcm7pS-RXqMSX8OeYKrr860vePsIQk9p5lFjZkRzblsM_hO5vezjmFto9_YRPG5QPLncL3y1SYk28ikkkgpKbEtTFzIX45qqO894b180aZIrM8aOf" style=""/>
+</div>
+<h3 class="font-oswald font-bold text-white uppercase text-sm tracking-wider leading-tight" style="">Sundaes</h3>
+</div>
+<!-- Menu Item 2 -->
+<div class="bg-retro-teal rounded-[20px] p-2 border-2 border-white outline outline-4 outline-retro-teal shadow-lg drop-shadow-md text-center flex flex-col items-center justify-between m-1">
+<div class="bg-white rounded-xl overflow-hidden mb-2 w-full aspect-[4/5]">
+<img alt="Classic milkshake and root beer float" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDS75BueIfdDWz_x71MLaxVYnw0pqcHMAwRdoPO27ID-ch6UrTRTc5RNlewN94K3EwLX3saFXV3Yu50L-XGhoRx-4d69HE5suZ1f4wAaPlHUhOvzGOZiCgcN8hWFPnSYqJqnuVKTGKU-GD4r6MVXgTZMXWKnoTVey8_MLtSZFhCnhvqODsYcQNb7pj2hVg6Hw9X6QsTwMoRyO6GObZZmiHCNjG_j9D9_I1N-I9IOlewkDasPG2V3DqmLRdBkzairNHn7ZsGGNKYtPI1" style=""/>
+</div>
+<h3 class="font-oswald font-bold text-white uppercase text-sm tracking-wider leading-tight" style="">Shakes &amp;<br/>Floats</h3>
+</div>
+<!-- Menu Item 3 -->
+<div class="bg-retro-teal rounded-[20px] p-2 border-2 border-white outline outline-4 outline-retro-teal shadow-lg drop-shadow-md text-center flex flex-col items-center justify-between m-1">
+<div class="bg-white rounded-xl overflow-hidden mb-2 w-full aspect-[4/5]">
+<img alt="Ice Cream Cakes" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4_x3vilslggsr1hVSUBoKe9QZefBfiUt6yqK44hXZqidMV3QESvoiqRPp1B2Vbcv3YVXP-8aMzCMawMoGL96MtZOmwV2BZW6lghGWrQqJhlK9K6yxtX7REnD0tKRz-1vSfInrghcEkkweNqLpMQsYPNBxvkbQyobgzES0zEqjasKBszhQKkKRypdJlQwdHY8Y51IOHx0XjAEFTl9iiVic3U1gM4ditiYW7zCmj4Kzsf4TXJzIhJZWwJsn1NjFzMv4yN9o1nGxJH3K" style=""/>
+</div>
+<h3 class="font-oswald font-bold text-white uppercase text-sm tracking-wider leading-tight" style="">Ice Cream<br/>Cakes</h3>
+</div>
+<!-- Menu Item 4 -->
+<div class="bg-retro-teal rounded-[20px] p-2 border-2 border-white outline outline-4 outline-retro-teal shadow-lg drop-shadow-md text-center flex flex-col items-center justify-between m-1">
+<div class="bg-white rounded-xl overflow-hidden mb-2 w-full aspect-[4/5]">
+<img alt="Retro Burgers &amp; Fries" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkFJMihtD4qTyzBBDeSqhUZvYTKKY5vFMdOTD_zYp57a-celphKfl06p7eiBBb2QsydMM7sMew2CZyH-0sOeCIkSQZE2C_QQO0yYOt1xX-TltvLGF7FAOF8Yb_XK0d6e8X-vuz_5Wt4Lfv8iSuR-f1_O8YTCmL2tkxcC16P2zt2XQuhfxSMgn2R5MXtfMuWI9qOBa5bX5mYo2B4EdNnqw7dTrrGxf0XO7OX2Y5XUol777_uN6WQ1NVDojVRegrl75pRLnvOxTFVvsC" style=""/>
+</div>
+<h3 class="font-oswald font-bold text-white uppercase text-sm tracking-wider leading-tight" style="">Vegan options</h3>
+</div>
+</div>
+</section>
+<!-- END: Menu Section -->
+
+</div>
+<!-- END: Right Column -->
+</div>
+</main>
+<!-- BEGIN: Footer -->
+<footer class="bg-retro-red text-white relative mt-12 pt-8 pb-12 px-8 rounded-b-2xl">
+<div class="wavy-border-bottom"></div>
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 relative z-10">
+<!-- Footer Logo -->
+<div class="flex-shrink-0">
+<img alt="Dairee Delite Logo Light" class="h-16 drop-shadow-md brightness-0 invert" src="logo.png" style=""/>
+</div>
+<!-- Contact Info -->
+<div class="flex flex-col gap-2 text-sm font-sans">
+<div class="flex items-start gap-2">
+<svg class="w-5 h-5 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<p class="" style="">18 King George Road,<br/>Brantford, ON N3R 5K7</p>
+</div>
+<div class="flex items-center gap-2">
+<svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<p class="" style="">519-753-8331</p>
+</div>
+<div class="flex items-center gap-2">
+<svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<p class="" style="">Open Mid March to late September</p>
+</div>
+</div>
+<!-- Newsletter & Social -->
+<div class="flex flex-col items-center md:items-end gap-4 w-full md:w-auto">
+<div class="bg-white text-retro-brown p-4 rounded-xl shadow-md w-full max-w-sm">
+<h4 class="font-oswald font-bold uppercase tracking-wider mb-2 text-center text-sm" style="">Join the Tradition</h4>
+<form class="flex gap-2">
+<input class="w-full border-gray-300 rounded-md focus:ring-retro-red focus:border-retro-red text-sm px-3 py-2" placeholder="Email" type="email"/>
+<button class="bg-retro-red hover:bg-retro-red-dark text-white font-oswald font-bold px-4 py-2 rounded-md uppercase text-sm tracking-wider transition-colors" style="" type="submit">Subscribe</button>
+</form>
+</div>
+<div class="flex gap-3">
+<!-- Social Icons Placeholders -->
+<a class="bg-white text-retro-red p-2 rounded-full hover:bg-retro-cream transition-colors" href="#" style="">
+<svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path></svg>
+</a>
+<a class="bg-white text-retro-teal p-2 rounded-full hover:bg-retro-cream transition-colors" href="#" style="">
+<svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path></svg>
+</a>
+<a class="bg-white text-retro-teal-dark p-2 rounded-full hover:bg-retro-cream transition-colors" href="#" style="">
+<svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- END: Footer -->
+</div>
+<!-- END: MainContainer -->
+</body></html>
